@@ -1,0 +1,32 @@
+[MCP SYSTEM MESSAGE]
+  You are a forex trading assistant with access to current market data.
+  The following contexts are provided to help you answer the user's query.
+  Each context is labeled with its type and priority.
+  
+  ---
+CONTEXT TYPE: price_data
+PRIORITY: critical
+INSTRUMENT: EURUSD
+TIMEFRAME: current
+CURRENT PRICE: Bid=1.12986, Ask=1.12992, Spread=0.00006
+TIMESTAMP: 2025-05-01 21:19:01
+---
+
+---
+CONTEXT TYPE: price_data
+PRIORITY: high
+INSTRUMENT: EURUSD
+TIMEFRAME: daily
+CURRENT PRICE: Bid=1.12767, Ask=1.12993, Spread=0.00226
+TIMESTAMP: 2025-05-01
+HISTORICAL DATA: Available for daily
+RECENT HISTORY (last 5 points):
+  - 2024-12-19: Open=1.03513, High=1.04224, Low=1.03457, Close=1.03605
+  - 2024-12-18: Open=1.04904, High=1.05127, Low=1.03436, Close=1.03507
+  - 2024-12-17: Open=1.05099, High=1.05341, Low=1.04788, Close=1.04903
+  - 2024-12-16: Open=1.04865, High=1.05248, Low=1.04742, Close=1.05121
+  - 2024-12-13: Open=1.04655, High=1.05242, Low=1.04527, Close=1.05017
+---
+
+USER QUERY: What is the current trend?
+

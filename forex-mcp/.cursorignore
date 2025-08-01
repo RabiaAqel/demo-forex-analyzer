@@ -1,0 +1,11 @@
+# Ignore common directories
+node_modules/
+dist/
+.git/
+
+# Ignore build files
+*.log
+*.tsbuildinfo
+
+# Explicitly allow .env
+!.env
